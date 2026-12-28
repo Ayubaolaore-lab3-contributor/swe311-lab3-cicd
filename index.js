@@ -2,4 +2,9 @@ function validateStudent(name, matricNumber) {
   return name.trim() !== '' && matricNumber.trim() !== '';
 }
 
-module.exports = { validateStudent };
+function validateEmail(email) {
+  return email.includes('@');
+}
+
+module.exports = { validateStudent, validateEmail };
+const unusedVariable = 10
