@@ -1,0 +1,26 @@
+{
+  "name": "swe311-lab3-cicd",
+  "version": "1.0.0",
+  "description": "SWE311 Lab 3.1 – Collaborative Fork-and-Pull &amp; GitHub Actions CI/CD",
+  "main": "index.js",
+ "scripts": {
+  "test": "jest",
+  "lint": "eslint ."
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayubaolaore/swe311-lab3-cicd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ayubaolaore/swe311-lab3-cicd/issues"
+  },
+  "homepage": "https://github.com/Ayubaolaore/swe311-lab3-cicd#readme",
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "jest": "^30.5.2"
+  }
+}
