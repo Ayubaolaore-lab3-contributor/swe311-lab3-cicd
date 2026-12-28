@@ -7,4 +7,3 @@ function validateEmail(email) {
 }
 
 module.exports = { validateStudent, validateEmail };
-const unusedVariable = 10
